@@ -1,0 +1,1 @@
+> We like to work together and we need your help. If you have any test scenarios you would like to see implemented, send us your suggestion, we guarantee that we reply to every message. Communication with the users is considered very important in Crystal.
