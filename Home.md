@@ -18,14 +18,14 @@ To start the backoffice application `# ./startCrystalBo.sh`
 
 ### 2 - crystal 
 
-The main front-end business intelligence application supported by Pentaho BA Server (v6.0.1-386).
+The main front-end is a business intelligence application based on the Pentaho BA Server (v6.0.1-386).
 
-To start the business intelligence application, run `./startCrystalBi.sh`.
+To start the server simply run `./startCrystalBi.sh`.
 
-You can check the logged activities executing `tailf ./Dependencies/biserver-ce/tomcat/logs/catalina.out`.
+You can check the log trail executing `tailf ./Dependencies/biserver-ce/tomcat/logs/catalina.out`.
 Please remember that the Pentaho BA Server requires 4Gb of RAM for its execution.
-The Pentaho BA Server is available at port 8080 by default.
+The Pentaho BA Server is available at port 8080 by default (`http://localhost:8080/pentaho`).
 
-After the server has been started you can access to the Pentaho BA server using the URL `http://localhost:8080/pentaho`.
+After the server has been started you can access to the Crystal dashboards using the URL `http://localhost:8080/crystal`.
 
-To stop the Pentaho BA Server you can simply execute `./stopCrystalBi.sh` from a terminal.
+To stop the server you can simply execute `./stopCrystalBi.sh` from a terminal.
