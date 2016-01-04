@@ -29,3 +29,8 @@ The Pentaho BA Server is available at port 8080 by default (`http://localhost:80
 After the server has been started you can access to the Crystal dashboards using the URL `http://localhost:8080/crystal`.
 
 To stop the server you can simply execute `./stopCrystalBi.sh` from a terminal.
+
+### 3 - Alfresco
+To sucessfully run your tests you need to have the rmi server hostname specified on your catalina OPTS. This is because jmeter relies on RMI communication with alfresco to extract the mbeans jmx information. See example below.
+ 
+CATALINA_OPTS="${CATALINA_OPTS} -Djava.rmi.server.hostname=<your_alfresco_hostname_or_ip> -Xms3G -Xmx3G -XX:MaxPermSize=512m -Dcom.sun.management.jmxremote"
