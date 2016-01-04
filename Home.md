@@ -34,3 +34,7 @@ To stop the server you can simply execute `./stopCrystalBi.sh` from a terminal.
 To sucessfully run your tests you need to have the rmi server hostname specified on your catalina OPTS. This is because jmeter relies on RMI communication with alfresco to extract the mbeans jmx information. See example below.
  
 CATALINA_OPTS="${CATALINA_OPTS} -Djava.rmi.server.hostname=\<your_alfresco_hostname_or_ip\> -Xms3G -Xmx3G -XX:MaxPermSize=512m -Dcom.sun.management.jmxremote"
+
+### 4 - Firefox, Chrome and Selenium
+
+Depending on your browser version of Firefox (or chrome) you may need to update your selenium-driver. Currently Crystal ships with the latest version of the firefox driver 2.48.2 that is suitable for Firefox 43.0.3. If you need to update your selenium driver, simply replace the jar file (selenium-firefox-driver-2.48.2.jar) with a newer version. This file is located under dependecies/jmeter/lib.
