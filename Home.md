@@ -38,3 +38,13 @@ CATALINA_OPTS="${CATALINA_OPTS} -Djava.rmi.server.hostname=\<your_alfresco_hostn
 ### 4 - Firefox, Chrome and Selenium
 
 Depending on your browser version of Firefox (or chrome) you may need to update your selenium-driver. Currently Crystal ships with the latest version of the firefox driver 2.48.2 that is suitable for Firefox 43.0.3. If you need to update your selenium driver, simply replace the jar file (selenium-firefox-driver-2.48.2.jar) with a newer version. This file is located under dependecies/jmeter/lib.
+
+### 5 - Disable your CSRF Token Filter in share
+
+Some of the Jmeter requests can be wrongly seen as attacks by share CSRFPolicy Filter. Before running the share automation tests make sure you disable the CSRF Token Filter on your share-config-custom.xml.
+
+   <!-- Disable the CSRF Token Filter -->
+
+   <config evaluator="string-compare" condition="CSRFPolicy" replace="true">
+      <filter/>
+   </config>
