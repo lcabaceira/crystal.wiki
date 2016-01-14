@@ -43,10 +43,10 @@ Depending on your browser version of Firefox (or chrome) you may need to update 
 
 Some of the Jmeter requests can be wrongly seen as attacks by share CSRFPolicy Filter. Before running the share automation tests make sure you disable the CSRF Token Filter on your share-config-custom.xml.
 
-   <!-- Disable the CSRF Token Filter -->
+<!-- Disable the CSRF Token Filter -->
 
 ```xml 
 <config evaluator="string-compare" condition="CSRFPolicy" replace="true">
       <filter/>
-   </config>
+</config>
 ```
