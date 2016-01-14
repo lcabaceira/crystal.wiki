@@ -45,7 +45,8 @@ Some of the Jmeter requests can be wrongly seen as attacks by share CSRFPolicy F
 
    <!-- Disable the CSRF Token Filter -->
 
- <code>  <config evaluator="string-compare" condition="CSRFPolicy" replace="true">
+```xml <config evaluator="string-compare" condition="CSRFPolicy" replace="true">
       <filter/>
    </config>
 </code>
+```
