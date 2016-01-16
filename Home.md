@@ -24,9 +24,9 @@ To start the server simply run `./startCrystalBi.sh`.
 
 You can check the log trail executing `tailf ./Dependencies/biserver-ce/tomcat/logs/catalina.out`.
 Please remember that the Pentaho BA Server requires 4Gb of RAM for its execution.
-The Pentaho BA Server is available at port 8080 by default (`http://localhost:8080/pentaho`).
+The Pentaho BA Server is available at port 9090 (`http://localhost:9090/pentaho`).
 
-After the server has been started you can access to the Crystal dashboards using the URL `http://localhost:8080/crystal`.
+After the server has been started you can access to the Crystal dashboards using the URL `http://localhost:9090/crystal`.
 
 To stop the server you can simply execute `./stopCrystalBi.sh` from a terminal.
 
