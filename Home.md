@@ -75,8 +75,8 @@ We are now ready to run the test. Double check the parameters are correct and cl
 
 The test will start running, to check on progress click on the build number i.e.
 
-![Select build number](/home/miguel/Pictures/jenkins7.png /home/miguel/Pictures/jenkins6.png)
+![Select build number](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins6.png)
 
 Then click on ```Console Output``` to monitor test progress
 
-![Console Output](/home/miguel/Pictures/jenkins7.png /home/miguel/Pictures/jenkins7.png)
+![Console Output](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins7.png)
