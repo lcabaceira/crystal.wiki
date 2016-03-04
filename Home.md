@@ -71,6 +71,8 @@ Save the changes and click on ```Build with Parameters```
 
 We are now ready to run the test. Double check the parameters are correct and click on ```Build```
 
+![Start the test](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins8.png)
+
 The test will start running, to check on progress click on the build number i.e.
 
 ![Select build number](/home/miguel/Pictures/jenkins7.png /home/miguel/Pictures/jenkins6.png)
