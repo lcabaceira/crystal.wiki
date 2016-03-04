@@ -50,3 +50,31 @@ Some of the Jmeter requests can be wrongly seen as attacks by share CSRFPolicy F
       <filter/>
 </config>
 ```
+
+### 6 - Jenkins
+
+To run a test via Jenkins go to `http://localhost:6080`. Then click on ```alfresco-jtests```
+
+![Alfresco Project](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins1.png)
+
+Now click on ```Configure```
+
+![Configure Test](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins2.png)
+
+Populate all parameters according to your installation. 
+
+![Configure Test and Save changes](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins3.png)
+
+Save the changes and click on ```Build with Parameters```
+
+![Ready to run the test](https://github.com/lcabaceira/crystal/blob/master/wiki-images/jenkins4.png)
+
+We are now ready to run the test. Double check the parameters are correct and click on ```Build```
+
+The test will start running, to check on progress click on the build number i.e.
+
+![Select build number](/home/miguel/Pictures/jenkins7.png /home/miguel/Pictures/jenkins6.png)
+
+Then click on ```Console Output``` to monitor test progress
+
+![Console Output](/home/miguel/Pictures/jenkins7.png /home/miguel/Pictures/jenkins7.png)
