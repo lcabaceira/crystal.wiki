@@ -116,7 +116,7 @@ Once we have the query logs (referring to your alfresco installation and your sp
 
 ```./parse.sh sqlqueries.log > results.sql```
 
-We know have a file containing just "select" statements. We can now use a jmeter test plan that can consumes those queries and send them directly to the database.
+We now have a file containing just "select" statements. We can now use a jmeter test plan that can consumes those queries and send them directly to the database.
 
 First run jmeter from ```Dependencies/jmeter/bin``` folder i.e. ```./jmeter.sh```
 
