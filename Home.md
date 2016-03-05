@@ -118,9 +118,9 @@ Once we have the query logs (referring to your alfresco installation and your sp
 
 We now have a file containing just "select" statements. We can now use a jmeter test plan that can consumes those queries and send them directly to the database.
 
-First run jmeter from ```Dependencies/jmeter/bin``` folder i.e. ```./jmeter.sh```
+First copy the jdbc jar file for your database type to Dependencies/jmeter/lib folder. Then run jmeter from ```Dependencies/jmeter/bin``` folder i.e. ```./jmeter.sh```
 
-Then open the test plan named ```alfresco-db-test-plan.jmx```. Now we need to configure the JDBC connection by entering the details of our Alfresco database i.e.
+Open the test plan named ```alfresco-db-test-plan.jmx```. Configure the JDBC connection by entering the details of our Alfresco database i.e.
 
 ![JDBC Connections details](https://github.com/lcabaceira/crystal/blob/master/wiki-images/db-test1.png)
 
